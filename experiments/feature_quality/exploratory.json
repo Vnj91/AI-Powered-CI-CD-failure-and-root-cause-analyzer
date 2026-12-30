@@ -1,0 +1,659 @@
+{
+  "results": {
+    "original": {
+      "columns": [
+        "files_changed",
+        "lines_added",
+        "lines_deleted",
+        "number_of_commits",
+        "dependency_files_changed",
+        "ci_workflow_files_changed",
+        "docker_files_changed",
+        "test_files_changed",
+        "infrastructure_files_changed",
+        "previous_run_status_success",
+        "previous_run_status_failure",
+        "previous_run_status_other",
+        "previous_failure_count",
+        "recent_failure_count",
+        "recent_failure_rate",
+        "previous_failures_same_workflow",
+        "previous_failures_same_branch",
+        "similar_previous_failures",
+        "changed_extension_diversity",
+        "changed_ext_py_count",
+        "changed_ext_yml_count",
+        "changed_ext_yaml_count",
+        "changed_ext_json_count",
+        "changed_ext_tf_count",
+        "changed_ext_hcl_count",
+        "changed_ext_dockerfile_count",
+        "changed_ext_sh_count",
+        "changed_ext_md_count",
+        "changed_ext_js_count",
+        "changed_ext_ts_count",
+        "changed_ext_java_count",
+        "changed_ext_xml_count",
+        "changed_ext_other_count"
+      ],
+      "dropped": {},
+      "prob": [
+        0.93,
+        0.7533333333333333,
+        0.8,
+        0.88,
+        0.87,
+        0.8566666666666667,
+        0.8066666666666666,
+        0.7833333333333333,
+        0.7733333333333333,
+        0.7866666666666666
+      ],
+      "actual": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "run_ids": [
+        37022513558,
+        37029529277,
+        37045842304,
+        37056106577,
+        37057958671,
+        37059356467,
+        37062656218,
+        37065751784,
+        37096747451,
+        37100694493
+      ],
+      "n_train": 39,
+      "threshold": 0.48,
+      "metrics": {
+        "accuracy": 0.2,
+        "precision": 0.2,
+        "recall": 1.0,
+        "f1": 0.3333333333333333,
+        "matrix": [
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "fixed_050": {
+        "accuracy": 0.2,
+        "precision": 0.2,
+        "recall": 1.0,
+        "f1": 0.3333333333333333,
+        "matrix": [
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      }
+    },
+    "optimized": {
+      "columns": [
+        "files_changed",
+        "lines_added",
+        "lines_deleted",
+        "number_of_commits",
+        "dependency_files_changed",
+        "ci_workflow_files_changed",
+        "docker_files_changed",
+        "test_files_changed",
+        "infrastructure_files_changed",
+        "previous_run_status_success",
+        "previous_run_status_failure",
+        "previous_run_status_other",
+        "previous_failure_count",
+        "recent_failure_count",
+        "recent_failure_rate",
+        "previous_failures_same_workflow",
+        "previous_failures_same_branch",
+        "similar_previous_failures",
+        "changed_extension_diversity",
+        "changed_ext_py_count",
+        "changed_ext_yml_count",
+        "changed_ext_yaml_count",
+        "changed_ext_json_count",
+        "changed_ext_tf_count",
+        "changed_ext_hcl_count",
+        "changed_ext_dockerfile_count",
+        "changed_ext_sh_count",
+        "changed_ext_md_count",
+        "changed_ext_js_count",
+        "changed_ext_ts_count",
+        "changed_ext_java_count",
+        "changed_ext_xml_count",
+        "changed_ext_other_count"
+      ],
+      "dropped": {},
+      "prob": [
+        0.9117103342134303,
+        0.7754376069407029,
+        0.8472227999039142,
+        0.8793770008800967,
+        0.8543770008800968,
+        0.8471042736073696,
+        0.775224223102319,
+        0.7402102175000781,
+        0.7953942199870991,
+        0.7560588410987017
+      ],
+      "actual": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "run_ids": [
+        37022513558,
+        37029529277,
+        37045842304,
+        37056106577,
+        37057958671,
+        37059356467,
+        37062656218,
+        37065751784,
+        37096747451,
+        37100694493
+      ],
+      "n_train": 39,
+      "threshold": 0.5,
+      "metrics": {
+        "accuracy": 0.2,
+        "precision": 0.2,
+        "recall": 1.0,
+        "f1": 0.3333333333333333,
+        "matrix": [
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "fixed_050": {
+        "accuracy": 0.2,
+        "precision": 0.2,
+        "recall": 1.0,
+        "f1": 0.3333333333333333,
+        "matrix": [
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      }
+    },
+    "corrected_RF": {
+      "columns": [
+        "files_changed",
+        "lines_added",
+        "lines_deleted",
+        "dependency_files_changed",
+        "ci_workflow_files_changed",
+        "docker_files_changed",
+        "test_files_changed",
+        "previous_failure_count",
+        "recent_failure_rate",
+        "previous_failures_same_workflow",
+        "changed_extension_diversity",
+        "changed_ext_py_count",
+        "changed_ext_yml_count",
+        "changed_ext_yaml_count",
+        "changed_ext_json_count",
+        "changed_ext_md_count",
+        "changed_ext_js_count",
+        "changed_ext_other_count"
+      ],
+      "dropped": {
+        "number_of_commits": "constant",
+        "infrastructure_files_changed": "constant",
+        "previous_run_status_success": "constant",
+        "previous_run_status_failure": "constant",
+        "previous_run_status_other": "constant",
+        "recent_failure_count": "identical to previous_failure_count",
+        "previous_failures_same_branch": "constant",
+        "similar_previous_failures": "identical to previous_failures_same_workflow",
+        "changed_ext_tf_count": "constant",
+        "changed_ext_hcl_count": "constant",
+        "changed_ext_dockerfile_count": "identical to docker_files_changed",
+        "changed_ext_sh_count": "constant",
+        "changed_ext_ts_count": "constant",
+        "changed_ext_java_count": "constant",
+        "changed_ext_xml_count": "constant"
+      },
+      "prob": [
+        0.8766666666666667,
+        0.62,
+        0.7633333333333333,
+        0.7933333333333333,
+        0.83,
+        0.83,
+        0.83,
+        0.83,
+        0.7533333333333333,
+        0.9233333333333333
+      ],
+      "actual": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "run_ids": [
+        37022513558,
+        37029529277,
+        37045842304,
+        37056106577,
+        37057958671,
+        37059356467,
+        37062656218,
+        37065751784,
+        37096747451,
+        37100694493
+      ],
+      "n_train": 39,
+      "threshold": 0.41,
+      "metrics": {
+        "accuracy": 0.2,
+        "precision": 0.2,
+        "recall": 1.0,
+        "f1": 0.3333333333333333,
+        "matrix": [
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      }
+    },
+    "corrected_LR": {
+      "columns": [
+        "files_changed",
+        "lines_added",
+        "lines_deleted",
+        "dependency_files_changed",
+        "ci_workflow_files_changed",
+        "docker_files_changed",
+        "test_files_changed",
+        "previous_failure_count",
+        "recent_failure_rate",
+        "previous_failures_same_workflow",
+        "changed_extension_diversity",
+        "changed_ext_py_count",
+        "changed_ext_yml_count",
+        "changed_ext_yaml_count",
+        "changed_ext_json_count",
+        "changed_ext_md_count",
+        "changed_ext_js_count",
+        "changed_ext_other_count"
+      ],
+      "dropped": {
+        "number_of_commits": "constant",
+        "infrastructure_files_changed": "constant",
+        "previous_run_status_success": "constant",
+        "previous_run_status_failure": "constant",
+        "previous_run_status_other": "constant",
+        "recent_failure_count": "identical to previous_failure_count",
+        "previous_failures_same_branch": "constant",
+        "similar_previous_failures": "identical to previous_failures_same_workflow",
+        "changed_ext_tf_count": "constant",
+        "changed_ext_hcl_count": "constant",
+        "changed_ext_dockerfile_count": "identical to docker_files_changed",
+        "changed_ext_sh_count": "constant",
+        "changed_ext_ts_count": "constant",
+        "changed_ext_java_count": "constant",
+        "changed_ext_xml_count": "constant"
+      },
+      "prob": [
+        0.8746085102778195,
+        0.8743415674594015,
+        0.934381119831942,
+        0.7412809492087455,
+        0.741280920521127,
+        0.741280920521127,
+        0.741280920521127,
+        0.741280920521127,
+        0.9348271944920944,
+        0.9349697253473945
+      ],
+      "actual": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "run_ids": [
+        37022513558,
+        37029529277,
+        37045842304,
+        37056106577,
+        37057958671,
+        37059356467,
+        37062656218,
+        37065751784,
+        37096747451,
+        37100694493
+      ],
+      "n_train": 39,
+      "threshold": 0.31,
+      "metrics": {
+        "accuracy": 0.2,
+        "precision": 0.2,
+        "recall": 1.0,
+        "f1": 0.3333333333333333,
+        "matrix": [
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      }
+    },
+    "static_RF": {
+      "columns": [
+        "files_changed",
+        "lines_added",
+        "lines_deleted",
+        "dependency_files_changed",
+        "ci_workflow_files_changed",
+        "docker_files_changed",
+        "test_files_changed",
+        "changed_extension_diversity",
+        "changed_ext_py_count",
+        "changed_ext_yml_count",
+        "changed_ext_yaml_count",
+        "changed_ext_json_count",
+        "changed_ext_md_count",
+        "changed_ext_js_count",
+        "changed_ext_other_count"
+      ],
+      "dropped": {
+        "number_of_commits": "constant",
+        "infrastructure_files_changed": "constant",
+        "changed_ext_tf_count": "constant",
+        "changed_ext_hcl_count": "constant",
+        "changed_ext_dockerfile_count": "identical to docker_files_changed",
+        "changed_ext_sh_count": "constant",
+        "changed_ext_ts_count": "constant",
+        "changed_ext_java_count": "constant",
+        "changed_ext_xml_count": "constant"
+      },
+      "prob": [
+        0.8503682983682984,
+        0.6656410256410256,
+        0.7678020435812359,
+        0.7462742979351166,
+        0.7680637716193272,
+        0.7680637716193272,
+        0.7680637716193272,
+        0.7680637716193272,
+        0.7434742686238438,
+        0.94
+      ],
+      "actual": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "run_ids": [
+        37022513558,
+        37029529277,
+        37045842304,
+        37056106577,
+        37057958671,
+        37059356467,
+        37062656218,
+        37065751784,
+        37096747451,
+        37100694493
+      ],
+      "n_train": 39,
+      "threshold": 0.33,
+      "metrics": {
+        "accuracy": 0.2,
+        "precision": 0.2,
+        "recall": 1.0,
+        "f1": 0.3333333333333333,
+        "matrix": [
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      }
+    },
+    "static_LR": {
+      "columns": [
+        "files_changed",
+        "lines_added",
+        "lines_deleted",
+        "dependency_files_changed",
+        "ci_workflow_files_changed",
+        "docker_files_changed",
+        "test_files_changed",
+        "changed_extension_diversity",
+        "changed_ext_py_count",
+        "changed_ext_yml_count",
+        "changed_ext_yaml_count",
+        "changed_ext_json_count",
+        "changed_ext_md_count",
+        "changed_ext_js_count",
+        "changed_ext_other_count"
+      ],
+      "dropped": {
+        "number_of_commits": "constant",
+        "infrastructure_files_changed": "constant",
+        "changed_ext_tf_count": "constant",
+        "changed_ext_hcl_count": "constant",
+        "changed_ext_dockerfile_count": "identical to docker_files_changed",
+        "changed_ext_sh_count": "constant",
+        "changed_ext_ts_count": "constant",
+        "changed_ext_java_count": "constant",
+        "changed_ext_xml_count": "constant"
+      },
+      "prob": [
+        0.8545147899850031,
+        0.8539955398349274,
+        0.8255211242368717,
+        0.560408845409026,
+        0.5604087986173343,
+        0.5604087986173343,
+        0.5604087986173343,
+        0.5604087986173343,
+        0.8273164464995335,
+        0.82796448706652
+      ],
+      "actual": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "run_ids": [
+        37022513558,
+        37029529277,
+        37045842304,
+        37056106577,
+        37057958671,
+        37059356467,
+        37062656218,
+        37065751784,
+        37096747451,
+        37100694493
+      ],
+      "n_train": 39,
+      "threshold": 0.45,
+      "metrics": {
+        "accuracy": 0.2,
+        "precision": 0.2,
+        "recall": 1.0,
+        "f1": 0.3333333333333333,
+        "matrix": [
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      }
+    },
+    "majority": {
+      "columns": [
+        "files_changed",
+        "lines_added",
+        "lines_deleted",
+        "dependency_files_changed",
+        "ci_workflow_files_changed",
+        "docker_files_changed",
+        "test_files_changed",
+        "changed_extension_diversity",
+        "changed_ext_py_count",
+        "changed_ext_yml_count",
+        "changed_ext_yaml_count",
+        "changed_ext_json_count",
+        "changed_ext_md_count",
+        "changed_ext_js_count",
+        "changed_ext_other_count"
+      ],
+      "dropped": {
+        "number_of_commits": "constant",
+        "infrastructure_files_changed": "constant",
+        "changed_ext_tf_count": "constant",
+        "changed_ext_hcl_count": "constant",
+        "changed_ext_dockerfile_count": "identical to docker_files_changed",
+        "changed_ext_sh_count": "constant",
+        "changed_ext_ts_count": "constant",
+        "changed_ext_java_count": "constant",
+        "changed_ext_xml_count": "constant"
+      },
+      "prob": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "run_ids": [
+        37022513558,
+        37029529277,
+        37045842304,
+        37056106577,
+        37057958671,
+        37059356467,
+        37062656218,
+        37065751784,
+        37096747451,
+        37100694493
+      ],
+      "n_train": 39,
+      "threshold": 0.5,
+      "metrics": {
+        "accuracy": 0.8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matrix": [
+          [
+            8,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "seconds": 13.5881100040001
+}
